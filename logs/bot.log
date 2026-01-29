@@ -1,0 +1,80 @@
+2025-01-28 14:25:10 - config.settings - INFO - Initialized Binance client in testnet mode
+2025-01-28 14:25:11 - client_wrapper - INFO - Initialized Binance client in testnet mode
+2025-01-28 14:25:11 - market_orders - INFO - MarketOrderExecutor initialized
+2025-01-28 14:25:12 - market_orders - INFO - Preparing market order: BUY 0.001 BTCUSDT
+2025-01-28 14:25:12 - client_wrapper - INFO - Current BTCUSDT price: 96234.50 USDT
+2025-01-28 14:25:12 - client_wrapper - INFO - Estimated cost: 96.23 USDT
+2025-01-28 14:25:12 - client_wrapper - INFO - Available balance: 10000.00 USDT
+2025-01-28 14:25:13 - market_orders - INFO - Placing market order: BUY 0.001 BTCUSDT
+2025-01-28 14:25:14 - market_orders - INFO - Market order executed successfully! Order ID: 123456789
+2025-01-28 14:25:14 - market_orders - INFO - Order details: {'orderId': 123456789, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'side': 'BUY', 'type': 'MARKET', 'executedQty': '0.001', 'cumQuote': '96.25'}
+2025-01-28 14:30:45 - config.settings - INFO - Initialized Binance client in testnet mode
+2025-01-28 14:30:46 - client_wrapper - INFO - Initialized Binance client in testnet mode
+2025-01-28 14:30:46 - limit_orders - INFO - LimitOrderExecutor initialized
+2025-01-28 14:30:47 - limit_orders - INFO - Preparing limit order: BUY 0.001 BTCUSDT @ 95000.0
+2025-01-28 14:30:47 - client_wrapper - INFO - Current market price: 96234.50
+2025-01-28 14:30:47 - limit_orders - INFO - Limit price is -1.28% from market
+2025-01-28 14:30:47 - client_wrapper - INFO - Estimated cost: 95.00 USDT, Available: 9903.75 USDT
+2025-01-28 14:30:48 - limit_orders - INFO - Placing limit order: BUY 0.001 BTCUSDT @ 95000.0 (TIF: GTC)
+2025-01-28 14:30:49 - limit_orders - INFO - Limit order placed successfully! Order ID: 123456790
+2025-01-28 14:30:49 - limit_orders - INFO - Order details: {'orderId': 123456790, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'BUY', 'type': 'LIMIT', 'origQty': '0.001', 'price': '95000.0', 'timeInForce': 'GTC'}
+2026-01-28 14:49:39 - client_wrapper - INFO - Initialized Binance client in testnet mode
+2026-01-28 14:49:39 - client_wrapper - ERROR - Failed to fetch balance: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-01-28 15:02:21 - client_wrapper - INFO - Initialized Binance client in testnet mode
+2026-01-28 15:02:22 - client_wrapper - ERROR - Failed to fetch balance: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-01-28 15:14:49 - client_wrapper - INFO - Initialized Binance client in testnet mode
+2026-01-28 15:14:50 - client_wrapper - ERROR - Failed to fetch balance: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-01-28 16:19:27 - client_wrapper - INFO - Initialized Binance client in testnet mode
+2026-01-28 16:19:27 - client_wrapper - ERROR - Failed to fetch balance: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-01-28 16:27:48 - client_wrapper - INFO - Initialized Binance client in testnet mode
+2026-01-28 16:27:49 - client_wrapper - ERROR - Failed to fetch balance: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-01-28 16:29:39 - client_wrapper - INFO - Initialized Binance client in testnet mode
+2026-01-28 16:29:40 - client_wrapper - ERROR - Failed to fetch balance: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-01-28 16:30:58 - client_wrapper - INFO - Initialized Binance client in testnet mode
+2026-01-28 16:30:58 - config.settings - INFO - MarketOrderExecutor initialized
+2026-01-28 16:30:58 - config.settings - INFO - Preparing market order: BUY 0.001 BTCUSDT
+2026-01-28 16:31:00 - config.settings - INFO - Current BTCUSDT price: 89394.7 USDT
+2026-01-28 16:31:00 - config.settings - INFO - Estimated cost: 89.39 USDT
+2026-01-28 16:31:00 - client_wrapper - ERROR - Failed to fetch balance: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-01-28 16:31:00 - config.settings - ERROR - Binance API error: Invalid API-key, IP, or permissions for action (Code: -2015)
+2026-01-28 16:31:02 - client_wrapper - INFO - Initialized Binance client in testnet mode
+2026-01-28 16:31:11 - client_wrapper - INFO - Initialized Binance client in testnet mode
+2026-01-28 16:31:11 - config.settings - INFO - LimitOrderExecutor initialized
+2026-01-28 16:31:11 - config.settings - INFO - Preparing limit order: BUY 0.001 BTCUSDT @ 84924.965
+2026-01-28 16:31:13 - config.settings - INFO - Current market price: 89399.6
+2026-01-28 16:31:13 - config.settings - INFO - Limit price is -5.01% from market
+2026-01-28 16:31:13 - config.settings - WARNING - Limit price is 5.01% away from market - order may not fill soon
+2026-01-28 16:31:14 - client_wrapper - ERROR - Failed to fetch balance: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-01-28 16:31:14 - config.settings - ERROR - Binance API error: Invalid API-key, IP, or permissions for action (Code: -2015)
+2026-01-28 16:33:54 - client_wrapper - INFO - Initialized Binance client in testnet mode
+2026-01-28 16:33:55 - client_wrapper - ERROR - Failed to fetch balance: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-01-28 20:41:31 - client_wrapper - INFO - Initialized Binance client in testnet mode
+2026-01-28 20:41:31 - client_wrapper - ERROR - Failed to fetch balance: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-01-28 23:38:32 - client_wrapper - INFO - Initialized Binance client in TESTNET mode
+2026-01-28 23:38:32 - client_wrapper - INFO - Using endpoint: https://testnet.binancefuture.com/fapi
+2026-01-28 23:38:33 - client_wrapper - ERROR - Failed to fetch balance: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-01-28 23:43:24 - client_wrapper - INFO - Initialized Binance client in TESTNET mode
+2026-01-28 23:43:24 - client_wrapper - INFO - Using endpoint: https://testnet.binancefuture.com/fapi
+2026-01-29 00:02:44 - client_wrapper - INFO - Initialized Binance client in TESTNET mode
+2026-01-29 00:02:44 - client_wrapper - INFO - Using endpoint: https://testnet.binancefuture.com/fapi
+2026-01-29 00:02:44 - config.settings - INFO - MarketOrderExecutor initialized
+2026-01-29 00:02:44 - config.settings - INFO - Preparing market order: BUY 0.001 BTCUSDT
+2026-01-29 00:02:45 - config.settings - INFO - Current BTCUSDT price: 89700.0 USDT
+2026-01-29 00:02:45 - config.settings - INFO - Estimated cost: 89.70 USDT
+2026-01-29 00:02:46 - config.settings - INFO - Available balance: 5000.00 USDT
+2026-01-29 00:02:46 - config.settings - INFO - Placing market order: BUY 0.001 BTCUSDT
+2026-01-29 00:02:46 - config.settings - ERROR - Binance API error: Order's notional must be no smaller than 100 (unless you choose reduce only). (Code: -4164)
+2026-01-29 00:11:56 - client_wrapper - INFO - Initialized Binance client in TESTNET mode
+2026-01-29 00:11:56 - client_wrapper - INFO - Using endpoint: https://testnet.binancefuture.com/fapi
+2026-01-29 00:12:09 - client_wrapper - INFO - Initialized Binance client in TESTNET mode
+2026-01-29 00:12:09 - client_wrapper - INFO - Using endpoint: https://testnet.binancefuture.com/fapi
+2026-01-29 00:12:09 - config.settings - INFO - LimitOrderExecutor initialized
+2026-01-29 00:12:09 - config.settings - INFO - Preparing limit order: BUY 0.001 BTCUSDT @ 95000.0
+2026-01-29 00:12:10 - config.settings - INFO - Current market price: 89564.9
+2026-01-29 00:12:10 - config.settings - INFO - Limit price is +6.07% from market
+2026-01-29 00:12:10 - config.settings - WARNING - Limit price is 6.07% away from market - order may not fill soon
+2026-01-29 00:12:11 - config.settings - INFO - Estimated cost: 95.00 USDT, Available: 5000.00 USDT
+2026-01-29 00:12:11 - config.settings - INFO - Placing limit order: BUY 0.001 BTCUSDT @ 95000.0 (TIF: GTC)
+2026-01-29 00:12:12 - config.settings - ERROR - Binance API error: Limit price can't be higher than 94030.13. (Code: -4016)
+2026-01-29 00:50:54 - client_wrapper - INFO - Initialized Binance client in TESTNET mode
+2026-01-29 00:50:54 - client_wrapper - INFO - Using endpoint: https://testnet.binancefuture.com/fapi
