@@ -1,8 +1,8 @@
 from binance.client import Client
 
 # ⚠️ REPLACE THESE WITH YOUR ACTUAL KEYS ⚠️
-BINANCE_API_KEY = "uuhRAcvmG2WnHujpKzNnI89dw9nhas3fDUD3N5WgtJpDz7rMJq1Fb2KwP3tfY74S"  # Example - use YOUR key
-BINANCE_SECRET_KEY = "kMXD67JdX2hfDA75dxJjCtlgzaoySQ3nolTaVaTH2HW1ZMRyMbNfaTkKUYeptGiN"  # Example - use YOUR secret
+BINANCE_API_KEY = ""  # Example - use YOUR key
+BINANCE_SECRET_KEY = ""  # Example - use YOUR secret
 
 print("Testing connection to Binance Testnet...")
 print(f"Key (first 10 chars): {BINANCE_API_KEY[:10]}...")
